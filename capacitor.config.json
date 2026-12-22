@@ -1,0 +1,8 @@
+{
+  "appId": "com.chldesign.ahorragasolina",
+  "appName": "Ahorra Gasolina",
+  "webDir": "out",
+  "server": {
+    "androidScheme": "https"
+  }
+}
