@@ -418,7 +418,7 @@ export default function Home() {
         {[
           { id: "list", icon: <List size={15} />, label: "Lista" },
           { id: "favs", icon: <Star size={15} />, label: `Favoritos${favorites.length ? ` (${favorites.length})` : ""}` },
-          { id: "map", icon: , label: "Mapa" },
+          { id: "map", icon: <MapPin size={15} />, label: "Mapa" },
           { id: "calc", icon: <Calculator size={15} />, label: "Ahorro" },
         ].map((tab) => (
           <button
