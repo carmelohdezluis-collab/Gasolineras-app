@@ -7,7 +7,7 @@ import { Geolocation } from "@capacitor/geolocation";
 
 const WORKER_URL =
   process.env.NEXT_PUBLIC_FUEL_API_URL ||
-  "https://odd-hall-a3c0.carmelohdezluis.workers.dev";
+  "https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/";
 
 const FUEL_FIELDS = [
   { value: "Precio Gasolina 95 E5", label: "95 E5" },
