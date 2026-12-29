@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useMemo, useEffect, useRef, Fragment } from "react";
-import { Navigation, Star, Map, List, Calculator, Fuel } from "lucide-react";
+import { Navigation, Star, Map, MapPin, List, Calculator, Fuel } from "lucide-react";
 import { Capacitor } from "@capacitor/core";
 import { Geolocation } from "@capacitor/geolocation";
 
